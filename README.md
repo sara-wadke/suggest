@@ -2,9 +2,9 @@
 
 > `suggest` catches mistyped terminal commands (type `pdw`, get `pwd`) and, when you don't know a command at all, lists commands with plain-English definitions or finds them by what you want to do.
 
-**Submitted by:** Sara Wadke, Roll No. 41
-**Team:** Sara Wadke (Roll No. 41), [Name 2, if any]
-**Repository:** [URL]
+
+**Team:** Sara Wadke- 41 ,Shubham Sukhdare 53
+**Repository:** [https://github.com/sara-wadke/suggest.git]
 **Date:** 30-11-2026
 **Platform:** macOS (MacBook Air), zsh (tested), bash (manual use only)
 **Version:** 1.1.0
